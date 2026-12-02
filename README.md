@@ -1,46 +1,30 @@
-
 # 👋 Olá, eu sou Gabriel Augusto!
 
-💻 **Estudante de Tecnologia | Desenvolvedor em formação**
+**Tecnólogo em Gestão de TI | Estudante de Full Stack Development (FIAP)**
 
-Sou formado em Gestão da Tecnologia da Informação pela FMU e atualmente estudo **Full Stack Development na FIAP**. Estou em busca da minha primeira oportunidade na área de tecnologia, sempre buscando aprender, desenvolver projetos e evoluir profissionalmente.
+Busco estágio em **TI, suporte técnico ou desenvolvimento de software**. Aprendo construindo projetos e hoje trabalho com controle de estoque e vendas, onde confiro cerca de 70 pedidos por dia com 98% de precisão. Levo esse cuidado com detalhes e processos para a tecnologia.
 
----
+## 🛠️ Tecnologias
 
-## 🚀 Sobre mim
-
-- 🎓 Graduado em Gestão da Tecnologia da Informação
-- 💻 Estudando Full Stack Development na FIAP
-- 🐍 Formação complementar em Python
-- 📚 Aprendendo por meio de projetos práticos
-- 🎯 Objetivo: ingressar na área de tecnologia
-
-## 🛠️ Tecnologias e ferramentas
-
-<div>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Full_Stack-Development-6A5ACD?style=for-the-badge" alt="Full Stack Development"/>
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📂 Projetos
 
-Aqui compartilho meus projetos de estudo, exercícios de programação e aplicações desenvolvidas durante minha jornada na tecnologia.
-
-- 🐍 Projetos em Python
-- 🌐 Projetos de desenvolvimento web
-- 🗃️ Aplicações com banco de dados
+- **[Planejador de vídeos do YouTube](LINK_DO_REPO)**: aplicação em Node.js integrada à YouTube Data API v3, com chaves protegidas por variáveis de ambiente.
+- **[Calculadora Web](LINK_DO_REPO)**: calculadora responsiva feita com HTML, CSS e JavaScript puro. [Ver online](LINK_GITHUB_PAGES)
 
 ## 🌱 Atualmente
 
-- Aprimorando meus conhecimentos em programação
-- Estudando desenvolvimento Full Stack
-- Construindo projetos para meu portfólio
-- Buscando oportunidades de estágio em tecnologia
+- Cursando pós-graduação em Full Stack Development na FIAP
+- Praticando com projetos para o portfólio
+- Em busca de estágio em tecnologia
 
-## 🤝 Vamos nos conectar?
+## 🤝 Contato
 
-Estou aberto a oportunidades de estágio, networking e colaboração em projetos de tecnologia.
-
-**Obrigado por visitar meu perfil!** 🚀
+[LinkedIn](LINK_DO_LINKEDIN)
